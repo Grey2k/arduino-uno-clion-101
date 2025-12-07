@@ -2,7 +2,7 @@
 
 // Константы для удобства
 const int LED_PIN = LED_BUILTIN;  // Встроенные светодиод  (на плате Arduino UNO D3 - 13 пин)
-const int BLINK_DELAY = 5000;      // Задержка в ms
+const int BLINK_DELAY = 500;      // Задержка в ms
 
 void setup() {
   // Настраиваем пин светодиода как выход
